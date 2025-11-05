@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>متجر الكيلاني</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">
+        <h1>متجر الكيلاني</h1>
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#cars">سيارات</a></li>
+            <li><a href="#machines">كشيك ولودر</a></li>
+            <li><a href="#clothes">ملابس</a></li>
+            <li><a href="#electronics">إلكترونيات</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <!-- قسم السيارات -->
+    <section id="cars">
+        <h2>سيارات</h2>
+        <div class="filter">
+            <label>فرز حسب السعر: </label>
+            <select id="car-products-sort">
+                <option value="default">الأحدث</option>
+                <option value="low">الأقل سعرًا</option>
+                <option value="high">الأعلى سعرًا</option>
+            </select>
+        </div>
+        <div class="products" id="car-products"></div>
+    </section>
+
+    <!-- قسم الكشيك/لودر -->
+    <section id="machines">
+        <h2>كشيك ولودر</h2>
+        <div class="filter">
+            <label>فرز حسب السعر: </label>
+            <select id="machine-products-sort">
+                <option value="default">الأحدث</option>
+                <option value="low">الأقل سعرًا</option>
+                <option value="high">الأعلى سعرًا</option>
+            </select>
+        </div>
+        <div class="products" id="machine-products"></div>
+    </section>
+
+    <!-- قسم الملابس -->
+    <section id="clothes">
+        <h2>ملابس</h2>
+        <div class="filter">
+            <label>فرز حسب السعر: </label>
+            <select id="clothes-products-sort">
+                <option value="default">الأحدث</option>
+                <option value="low">الأقل سعرًا</option>
+                <option value="high">الأعلى سعرًا</option>
+            </select>
+        </div>
+        <div class="products" id="clothes-products"></div>
+    </section>
+
+    <!-- قسم الإلكترونيات -->
+    <section id="electronics">
+        <h2>إلكترونيات</h2>
+        <div class="filter">
+            <label>فرز حسب السعر: </label>
+            <select id="electronics-products-sort">
+                <option value="default">الأحدث</option>
+                <option value="low">الأقل سعرًا</option>
+                <option value="high">الأعلى سعرًا</option>
+            </select>
+        </div>
+        <div class="products" id="electronics-products"></div>
+    </section>
+</main>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+</div>
+
+<!-- Cart -->
+<div id="cart">
+    <h3>عربة التسوق</h3>
+    <ul id="cart-items"></ul>
+    <p>الإجمالي: <span id="cart-total">0</span> ج.م</p>
+    <button id="checkout">الدفع</button>
+</div>
+
+<footer>
+    جميع الحقوق محفوظة &copy; 2025 متجر الرايق
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
